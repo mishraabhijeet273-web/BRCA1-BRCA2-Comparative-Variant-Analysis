@@ -1,0 +1,78 @@
+Evidence retrieval: 2 December 2026. Indexed records may lag live databases.
+
+BRCA1 c.68_69del | VCV000017662.188
+https://www.ncbi.nlm.nih.gov/clinvar/variation/17662/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/RCV000213650/
+Literature: https://pubmed.ncbi.nlm.nih.gov/33471991/
+Prediction: not retrieved / not applicable
+
+BRCA1 c.5266dup | VCV000017677.173
+https://www.ncbi.nlm.nih.gov/clinvar/variation/17677/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/RCV000019246.68/
+Literature: https://pmc.ncbi.nlm.nih.gov/articles/PMC9104289/
+Prediction: not retrieved / not applicable
+
+BRCA1 c.2612C>T | VCV000041812.97
+https://www.ncbi.nlm.nih.gov/clinvar/variation/41812/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/variation/41812/
+Literature: https://pubmed.ncbi.nlm.nih.gov/25194442/
+Prediction: not retrieved / not applicable
+
+BRCA1 c.3113A>G | VCV000041815.96
+https://www.ncbi.nlm.nih.gov/clinvar/variation/41815/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/variation/41815/
+Literature: https://doi.org/10.1002/mgg3.301
+Prediction: not retrieved / not applicable
+
+BRCA1 c.465A>C | VCV000219804.24
+https://www.ncbi.nlm.nih.gov/clinvar/variation/219804/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/variation/219804/
+Literature: https://pubmed.ncbi.nlm.nih.gov/25823446/
+Prediction: https://www.ncbi.nlm.nih.gov/clinvar/variation/219804/
+
+BRCA1 c.5522G>C | VCV000423044.25
+https://www.ncbi.nlm.nih.gov/clinvar/variation/423044/
+Population: https://erepo.clinicalgenome.org/evrepo/ui/classification/2a2d0f9b-6027-46b4-a102-0cbda99bce6e
+Literature: https://erepo.clinicalgenome.org/evrepo/ui/classification/2a2d0f9b-6027-46b4-a102-0cbda99bce6e
+Prediction: https://erepo.clinicalgenome.org/evrepo/ui/classification/2a2d0f9b-6027-46b4-a102-0cbda99bce6e
+
+BRCA2 c.5946del | VCV000009325.172
+https://www.ncbi.nlm.nih.gov/clinvar/variation/9325/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/RCV000129627.26/
+Literature: https://www.ncbi.nlm.nih.gov/clinvar/variation/9325/
+Prediction: not retrieved / not applicable
+
+BRCA2 c.2808_2811del | VCV000009322.176
+https://www.ncbi.nlm.nih.gov/clinvar/variation/9322/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/variation/9322/
+Literature: https://www.ncbi.nlm.nih.gov/clinvar/RCV000131102.25/
+Prediction: not retrieved / not applicable
+
+BRCA2 c.2971A>G | VCV000041545.103
+https://www.ncbi.nlm.nih.gov/clinvar/variation/41545/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/variation/41545/
+Literature: https://pmc.ncbi.nlm.nih.gov/articles/PMC4367084/
+Prediction: not retrieved / not applicable
+
+BRCA2 c.1114A>C | VCV000009329.101
+https://www.ncbi.nlm.nih.gov/clinvar/variation/9329/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/variation/9329/
+Literature: https://pmc.ncbi.nlm.nih.gov/articles/PMC4367084/
+Prediction: not retrieved / not applicable
+
+BRCA2 c.7684T>C | VCV000038114.41
+https://www.ncbi.nlm.nih.gov/clinvar/variation/38114/
+Population: https://erepo.clinicalgenome.org/evrepo/ui/classification/963b6ca3-70f9-409c-8aa6-bb9d7e70be8a
+Literature: https://erepo.clinicalgenome.org/evrepo/ui/classification/963b6ca3-70f9-409c-8aa6-bb9d7e70be8a
+Prediction: https://www.ncbi.nlm.nih.gov/clinvar/RCV001290190.10/
+
+BRCA2 c.7871A>G | VCV000096860.55
+https://www.ncbi.nlm.nih.gov/clinvar/variation/96860/
+Population: https://www.ncbi.nlm.nih.gov/clinvar/RCV000216510/
+Literature: https://erepo.clinicalgenome.org/evrepo/ui/classification/199d63ac-88a3-4082-b0c3-514f2191a1a1?version=1.0
+Prediction: https://erepo.clinicalgenome.org/evrepo/ui/classification/199d63ac-88a3-4082-b0c3-514f2191a1a1?version=1.0
+
+General methods: https://pubmed.ncbi.nlm.nih.gov/39142283/
+https://pubmed.ncbi.nlm.nih.gov/31131967/
+https://pubmed.ncbi.nlm.nih.gov/31853058/
+https://pubmed.ncbi.nlm.nih.gov/30209399/

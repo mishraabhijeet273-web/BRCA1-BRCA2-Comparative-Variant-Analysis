@@ -1,0 +1,6 @@
+FINAL REVIEW — evidence audit, 2 December 2026
+
+PASS: 315 and 87 raw annotations; 12 target rows matched by transcript, location, alleles and consequence. Four frameshift, eight missense; clinical classes 4/4/4 from selected records. Graphs and poster remain valid for these counts.
+UPDATED: all 12 rows have source-scoped clinical, population, literature and prediction-availability evidence, with source links. Added versioned ClinVar accessions, expert-review dates with date scope, rare BRCA2 c.7871A>G frequency (gnomAD v4.1.0 5/1614032), direct literature on common variants and a Japanese sequencing cohort.
+LIMITATIONS: not a uniform frequency dataset; exact release, frequency or denominator unavailable for some entries. VEP files omit SIFT/PolyPhen; frameshifts not applicable to missense scores, eight missense numerical pairs not retrieved. One qualitative external report available. Not every cited paper or supplementary datum independently reviewed. Review dates may differ from latest aggregate. No clinical conclusions or peer review.
+PUBLICATION: verify your identity/affiliation in the editable report, review the evidence, and accurately acknowledge assistance. GitHub/LinkedIn posting not performed.
