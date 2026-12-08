@@ -15,7 +15,6 @@ Twelve deliberately selected public ClinVar variants (six per gene) were annotat
 - `figures/`: actual comparison charts and scientific poster.
 - `portfolio/`: review, CV/interview and LinkedIn text.
 
-## Reproducibility and limitations
 ## Reproducibility and Limitations
 
 Variant annotations were obtained using Ensembl VEP and MANE Select transcripts. The original data files and supporting references are included for reproducibility.
