@@ -16,4 +16,10 @@ Twelve deliberately selected public ClinVar variants (six per gene) were annotat
 - `portfolio/`: review, CV/interview and LinkedIn text.
 
 ## Reproducibility and limitations
-Filter the original VEP exports by BRCA1 ENST00000357654.9 and BRCA2 ENST00000380152.8, MANE_Select, then match location/ref/alt. Frequency evidence is drawn from heterogeneous release-specific sources; no global frequency comparison is justified. Exact values and numerical SIFT/PolyPhen scores were not uniformly retrieved, and not all linked primary-paper details were independently reviewed. See the audit and report. No patient data, clinical interpretation, or wet-lab experiments. AI assistance was used for evidence organization, checks and documentation.
+## Reproducibility and Limitations
+
+Variant annotations were obtained using Ensembl VEP and MANE Select transcripts. The original data files and supporting references are included for reproducibility.
+
+This project is limited to selected BRCA1 and BRCA2 variants and publicly available data. Population frequency comparisons and pathogenicity predictions have limitations, and not all supporting evidence was independently verified. No clinical or experimental validation was performed.
+
+AI tools assisted with data organization, verification and documentation.
